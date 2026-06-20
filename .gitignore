@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+data/raw/*.csv
+data/sample/*.csv
+
+*.log
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup

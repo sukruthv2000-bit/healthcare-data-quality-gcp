@@ -1,0 +1,5 @@
+GCP_PROJECT_ID = "calcium-petal-500016-c8"
+GCS_BUCKET_NAME = "healthcare-data-lake-sukruth"
+BQ_DATASET_BRONZE = "healthcare_bronze"
+BQ_DATASET_SILVER = "healthcare_silver"
+BQ_DATASET_GOLD = "healthcare_gold"
